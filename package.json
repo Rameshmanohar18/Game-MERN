@@ -1,0 +1,28 @@
+{
+  "name": "battle-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Real-time Multiplayer Strategy Sandbox Battle Simulator",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @battle-simulator/backend --filter @battle-simulator/frontend dev",
+    "dev:backend": "pnpm --filter @battle-simulator/backend dev",
+    "dev:frontend": "pnpm --filter @battle-simulator/frontend dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,md,css}\"",
+    "seed": "pnpm --filter @battle-simulator/backend seed"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint": "^9.18.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
